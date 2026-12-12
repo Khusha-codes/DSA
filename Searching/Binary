@@ -1,0 +1,17 @@
+n = int(input("Enter no. of element in list: "))
+l = []
+for i in range(n):
+    el = int(input("Enter list element: "))
+    l.append(el)
+x = int(input("Enter number to search: "))
+R = 0
+L = len(l)
+while R<=L:
+    mid = (R+L)//2
+    if l[mid] == x:
+        print("Found")
+        break
+    elif l[mid]<x:
+        R = mid+1
+    else:
+        L = mid-1
